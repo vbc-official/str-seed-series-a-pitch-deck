@@ -1,0 +1,17 @@
+{
+  "name": "str-seed-series-a-pitch-deck",
+  "displayName": "Crafting Clear Seed and Series A Investor Pitch Decks (Xây dựng bộ Pitch Deck gọi vốn vòng Seed và Series A sắc bén)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-seed-series-a-pitch-deck",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Crafting Clear Seed and Series A Investor Pitch Decks | Xây dựng bộ Pitch Deck gọi vốn vòng Seed và Series A sắc bén - Cấu trúc bộ slide gọi vốn 10-15 trang giàu bằng chứng cho vòng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-seed-series-a-pitch-deck (Xây dựng bộ Pitch Deck gọi vốn vòng Seed và Series A sắc bén) to my current task",
+    "Validate inputs and checklist for str-seed-series-a-pitch-deck"
+  ]
+}
